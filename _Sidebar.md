@@ -1,2 +1,2 @@
 # Jump To
-* Emulation Core
+* [Emulation Core](https://github.com/ioncloud64/freemegb/wiki/Emulation-Core)
