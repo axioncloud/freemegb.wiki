@@ -1,3 +1,3 @@
-Welcome to the FreeMe!GB wiki!
+# The FreeMe!GB Wiki
 
-I've currently added this page as a temporary page for further construction.
+## text
